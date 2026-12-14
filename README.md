@@ -14,7 +14,7 @@ Jeden súbor, bez inštalácie, funguje offline.
 ## Ako na to
 1. V Copilote si vytvor agenta **Deck builder**:
    - Instructions: obsah súboru [`copilot/Copilot instrukcie.txt`](copilot/Copilot%20instrukcie.txt)
-   - Knowledge: [`copilot/Typy slajdov.md`](copilot/Typy%20slajdov.md) a [`copilot/Vzorova osnova.json`](copilot/Vzorova%20osnova.json)
+   - Knowledge: [`copilot/Typy slajdov.txt`](copilot/Typy%20slajdov.txt) a [`copilot/Vzorova osnova.txt`](copilot/Vzorova%20osnova.txt) (verzie .txt, lebo Copilot prijíma .txt; obsah je rovnaký ako v .md a .json)
 2. Agent ti z podkladov vytvorí osnovu (blok kódu JSON) → **Copy**.
 3. Otvor nástroj → **E** → `Ctrl+A`, `Ctrl+V` → `Ctrl+Enter`.
 4. Skontroluj slajdy a čísla (texty upravíš klávesom **R**).
