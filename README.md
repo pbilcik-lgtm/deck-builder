@@ -22,6 +22,14 @@ Jeden súbor, bez inštalácie, funguje offline.
 
 Všetky klávesové skratky a nástroje: kláves **?** v nástroji.
 
+## Import z PowerPointu
+V nástroji stlač **E → Importovať PowerPoint (.pptx)** (alebo súbor .pptx potiahni do okna) a vyber:
+- **Len dizajn** – farby, písma a logo z predlohy (šablóny) prezentácie,
+- **Dizajn + obsah** – navyše nadpisy, odrážky, tabuľky, grafy a poznámky ako nové slajdy,
+- **Len obsah** – slajdy bez zmeny dizajnu.
+
+Súbor sa spracuje iba v prehliadači (žiadne odosielanie). Starý formát .ppt najprv ulož ako .pptx.
+
 ## Typy slajdov
 titulka · kpi · graf (stĺpce / most / tabuľka) · podiel · tabulka · posolstvo · scenar · porovnanie · casova_os · body · rozhodnutia – popis v [`copilot/Typy slajdov.md`](copilot/Typy%20slajdov.md).
 

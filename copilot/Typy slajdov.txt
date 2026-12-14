@@ -15,6 +15,11 @@ Osnova je jeden JSON objekt: `{ "meta": {…}, "slajdy": [ … ] }`.
 | obdobia | popisky pre trendy v KPI kartách | ["Q1","Q2","Q3","Q4"] |
 | konfety | efekt pri schválení | false |
 
+## Dizajn a import z PowerPointu
+
+Farby, písma a logo **nie sú súčasťou osnovy**. Nastavujú sa v Deck builderi: **E → Importovať PowerPoint (.pptx)** → Len dizajn / Dizajn + obsah / Len obsah. Pri novej osnove z Copilota dizajn ostáva zachovaný.
+Osnova z importu má `meta.import` (názov súboru) – Copilot ju môže vylepšiť (nadpisy na závery, vhodnejšie typy slajdov), čísla nemení.
+
 ## Spoločné polia každého slajdu
 
 `typ` (povinné), `eyebrow` (krátka nálepka), `nadpis` (záver slajdu), `zdroj` (zobrazí sa v päte), `poznamky` (pre prezentujúceho, čítajú sa aj v režime prezentujúceho a autopilota).
