@@ -1,0 +1,527 @@
+{
+  "meta": {
+    "nazov": "Korporátne úvery – Q4 2026",
+    "datum": "14. 12. 2026",
+    "klasifikacia": "Interné",
+    "autor": "Korporátne produkty",
+    "tema": "tmava",
+    "obdobia": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "konfety": true
+  },
+  "slajdy": [
+    {
+      "typ": "titulka",
+      "kicker": "Korporátne bankovníctvo · interný review",
+      "nadpis": "Korporátne úvery",
+      "zvyraznenie": "Q4 2026",
+      "podnadpis": "Review portfólia, scenáre a stratégia na rok 2027",
+      "meta": [
+        "Vzorová osnova · fiktívne čísla",
+        "14. 12. 2026",
+        "11 slajdov · ~15 min"
+      ],
+      "poznamky": "Cieľ stretnutia: schváliť tri rozhodnutia na poslednom slajde."
+    },
+    {
+      "typ": "kpi",
+      "eyebrow": "Q4 2026 v číslach",
+      "nadpis": "Portfólio rastie, kvalita drží",
+      "karty": [
+        {
+          "popis": "Objem portfólia",
+          "hodnota": 2640,
+          "jednotka": "mil. EUR",
+          "zmena": "+3,3 % QoQ",
+          "hodnotenie": "dobre",
+          "trend": [
+            2410,
+            2480,
+            2555,
+            2640
+          ]
+        },
+        {
+          "popis": "Nové obchody Q4",
+          "hodnota": 312,
+          "jednotka": "mil. EUR",
+          "zmena": "+5,8 % QoQ",
+          "hodnotenie": "dobre",
+          "trend": [
+            268,
+            281,
+            295,
+            312
+          ]
+        },
+        {
+          "popis": "Čistá úroková marža",
+          "hodnota": 2.15,
+          "des": 2,
+          "jednotka": "% p. a.",
+          "zmena": "+2 bps QoQ",
+          "hodnotenie": "dobre",
+          "trend": [
+            2.09,
+            2.11,
+            2.13,
+            2.15
+          ]
+        },
+        {
+          "popis": "NPL ratio",
+          "hodnota": 1.8,
+          "des": 1,
+          "jednotka": "% z objemu",
+          "zmena": "pod limitom 2,5 %",
+          "hodnotenie": "neutral",
+          "trend": [
+            1.9,
+            1.9,
+            1.8,
+            1.8
+          ]
+        }
+      ],
+      "zaver": "**Záver:** rast +3,3 % QoQ pri NPL 1,8 % – stále pod limitom 2,5 %.",
+      "zdroj": "MIS report Q4 2026 (vzor)",
+      "poznamky": "Štyri čísla, ktoré musí publikum odniesť."
+    },
+    {
+      "typ": "graf",
+      "eyebrow": "Vývoj portfólia",
+      "nadpis": "Objem portfólia +9,5 % od začiatku roka",
+      "jednotka": "mil. EUR",
+      "polozky": [
+        {
+          "nazov": "Q1 2026",
+          "hodnota": 2410
+        },
+        {
+          "nazov": "Q2 2026",
+          "hodnota": 2480
+        },
+        {
+          "nazov": "Q3 2026",
+          "hodnota": 2555
+        },
+        {
+          "nazov": "Q4 2026",
+          "hodnota": 2640
+        }
+      ],
+      "pohlady": [
+        "stlpce",
+        "most",
+        "tabulka"
+      ],
+      "hero": {
+        "popis": "Objem portfólia · Q4 2026",
+        "hodnota": 2640,
+        "text": "mil. EUR · +3,3 % QoQ"
+      },
+      "fakty": [
+        {
+          "hodnota": "+85",
+          "text": "mil. EUR v Q4 – najväčší prírastok roka"
+        },
+        {
+          "hodnota": "+230",
+          "text": "mil. EUR od Q1 (+9,5 %)"
+        }
+      ],
+      "zdroj": "MIS report Q4 2026 (vzor)",
+      "poznamky": "Prepni na pohľad Most: ukáže prírastok v každom štvrťroku."
+    },
+    {
+      "typ": "podiel",
+      "eyebrow": "Segmenty",
+      "nadpis": "Mid-corp tvorí 43 % portfólia, SME má najvyššiu maržu",
+      "jednotka": "mil. EUR",
+      "polozky": [
+        {
+          "nazov": "SME",
+          "hodnota": 720,
+          "metriky": [
+            {
+              "popis": "Klienti",
+              "hodnota": 1850
+            },
+            {
+              "popis": "Marža",
+              "hodnota": 2.65,
+              "jednotka": "%"
+            },
+            {
+              "popis": "NPL",
+              "hodnota": 2.9,
+              "jednotka": "%"
+            },
+            {
+              "popis": "Ø úver",
+              "hodnota": 0.39,
+              "jednotka": "mil. EUR"
+            }
+          ]
+        },
+        {
+          "nazov": "Mid-corp",
+          "hodnota": 1140,
+          "metriky": [
+            {
+              "popis": "Klienti",
+              "hodnota": 410
+            },
+            {
+              "popis": "Marža",
+              "hodnota": 2.05,
+              "jednotka": "%"
+            },
+            {
+              "popis": "NPL",
+              "hodnota": 1.6,
+              "jednotka": "%"
+            },
+            {
+              "popis": "Ø úver",
+              "hodnota": 2.78,
+              "jednotka": "mil. EUR"
+            }
+          ]
+        },
+        {
+          "nazov": "Large corp",
+          "hodnota": 780,
+          "metriky": [
+            {
+              "popis": "Klienti",
+              "hodnota": 62
+            },
+            {
+              "popis": "Marža",
+              "hodnota": 1.85,
+              "jednotka": "%"
+            },
+            {
+              "popis": "NPL",
+              "hodnota": 1.1,
+              "jednotka": "%"
+            },
+            {
+              "popis": "Ø úver",
+              "hodnota": 12.58,
+              "jednotka": "mil. EUR"
+            }
+          ]
+        }
+      ],
+      "vybrat": 1,
+      "zdroj": "MIS report Q4 2026 (vzor)",
+      "poznamky": "Klikni na SME: najvyššia marža, ale aj najvyššie NPL."
+    },
+    {
+      "typ": "tabulka",
+      "eyebrow": "Odvetvia",
+      "nadpis": "Rast ťahajú služby a obchod, energetika mierne klesá",
+      "stlpce": [
+        {
+          "nazov": "Odvetvie"
+        },
+        {
+          "nazov": "Objem",
+          "jednotka": "mil. EUR",
+          "bar": true
+        },
+        {
+          "nazov": "Podiel",
+          "jednotka": "%",
+          "des": 1
+        },
+        {
+          "nazov": "Marža",
+          "jednotka": "%",
+          "des": 2
+        },
+        {
+          "nazov": "NPL",
+          "jednotka": "%",
+          "des": 1
+        },
+        {
+          "nazov": "QoQ",
+          "jednotka": "%",
+          "des": 1,
+          "znamienko": true,
+          "farbit": true
+        }
+      ],
+      "riadky": [
+        [
+          "Priemysel",
+          690,
+          26.1,
+          2.05,
+          1.7,
+          2.7
+        ],
+        [
+          "Nehnuteľnosti",
+          610,
+          23.1,
+          2.1,
+          1.9,
+          3.7
+        ],
+        [
+          "Obchod",
+          520,
+          19.7,
+          2.3,
+          2.2,
+          4
+        ],
+        [
+          "Služby",
+          440,
+          16.7,
+          2.4,
+          2,
+          7.3
+        ],
+        [
+          "Energetika",
+          380,
+          14.4,
+          1.9,
+          0.9,
+          -1.3
+        ]
+      ],
+      "suhrn": [
+        "Spolu",
+        2640,
+        100,
+        2.15,
+        1.8,
+        3.3
+      ],
+      "zvyraznit": [
+        3
+      ],
+      "poznamka": "Klikni na hlavičku stĺpca – tabuľka sa zoradí.",
+      "zdroj": "MIS report Q4 2026 (vzor)",
+      "poznamky": "Služby rastú najrýchlejšie, energetika jediná klesá."
+    },
+    {
+      "typ": "posolstvo",
+      "eyebrow": "Kľúčové posolstvo",
+      "velke": "+9,5 %",
+      "text": "rast objemu portfólia od začiatku roka",
+      "podtext": "pri NPL stabilne pod limitom 2,5 %",
+      "zdroj": "MIS report Q4 2026 (vzor)",
+      "poznamky": "Pauza. Nechaj číslo zapôsobiť."
+    },
+    {
+      "typ": "scenar",
+      "eyebrow": "Scenár 2027 · what-if",
+      "nadpis": "Každých 10 bps marže = ±2,6 mil. EUR ročného NII",
+      "vystup": {
+        "nazov": "Ročný NII",
+        "jednotka": "mil. EUR"
+      },
+      "objem": {
+        "nazov": "Objem",
+        "zaklad": 2640,
+        "jednotka": "mil. EUR",
+        "min": -10,
+        "max": 15,
+        "krok": 1
+      },
+      "sadzba": {
+        "nazov": "Marža",
+        "zaklad": 2.15,
+        "jednotka": "%",
+        "min": -50,
+        "max": 50,
+        "krok": 5
+      },
+      "scenare": [
+        {
+          "nazov": "Pesimistický",
+          "objem": -5,
+          "sadzba": -25
+        },
+        {
+          "nazov": "Base",
+          "objem": 0,
+          "sadzba": 0
+        },
+        {
+          "nazov": "Optimistický",
+          "objem": 8,
+          "sadzba": 15
+        }
+      ],
+      "poznamka": "Zjednodušený model: bez fondingu, rizika a poplatkov.",
+      "zdroj": "Výpočet: objem × marža",
+      "poznamky": "Posúvaj posuvníky podľa otázok alebo klikni do matice."
+    },
+    {
+      "typ": "porovnanie",
+      "eyebrow": "Stratégia 2027",
+      "nadpis": "Vyvážený mix vychádza najlepšie",
+      "moznosti": [
+        {
+          "nazov": "A · Rast objemu",
+          "podnazov": "Agresívna akvizícia Mid-corp",
+          "body": [
+            "Najvyšší prínos k NII",
+            "Vyššie riziko a spotreba kapitálu"
+          ],
+          "skore": [
+            5,
+            2,
+            2,
+            4
+          ]
+        },
+        {
+          "nazov": "B · Ochrana marže",
+          "podnazov": "Prísnejšia cenotvorba",
+          "body": [
+            "Nízke riziko",
+            "Strata podielu na trhu"
+          ],
+          "skore": [
+            3,
+            4,
+            4,
+            3
+          ]
+        },
+        {
+          "nazov": "C · Vyvážený mix",
+          "podnazov": "Rast Mid-corp + cenotvorba SME",
+          "body": [
+            "Stabilný rast NII",
+            "Riadené riziko"
+          ],
+          "skore": [
+            4,
+            4,
+            3,
+            4
+          ]
+        }
+      ],
+      "kriteria": [
+        {
+          "nazov": "Prínos k NII",
+          "vaha": 40
+        },
+        {
+          "nazov": "Riziko",
+          "vaha": 30
+        },
+        {
+          "nazov": "Kapitál (RWA)",
+          "vaha": 20
+        },
+        {
+          "nazov": "Realizovateľnosť",
+          "vaha": 10
+        }
+      ],
+      "zdroj": "Hodnotenie pracovnej skupiny (vzor)",
+      "poznamky": "Skóre 1–5, vážený súčet sa počíta automaticky."
+    },
+    {
+      "typ": "casova_os",
+      "eyebrow": "Implementácia",
+      "nadpis": "Od schválenia po prvé výsledky za 6 mesiacov",
+      "kroky": [
+        {
+          "datum": "10/2026",
+          "nazov": "Review portfólia",
+          "text": "Analýza segmentov a odvetví",
+          "stav": "hotovo"
+        },
+        {
+          "datum": "12/2026",
+          "nazov": "Schválenie stratégie",
+          "text": "Dnešné rozhodnutia",
+          "stav": "prebieha"
+        },
+        {
+          "datum": "1/2027",
+          "nazov": "Cenotvorba SME",
+          "text": "Nová cenová politika",
+          "stav": "plan"
+        },
+        {
+          "datum": "3/2027",
+          "nazov": "Mid-corp ofenzíva",
+          "text": "+2 FTE underwriting",
+          "stav": "plan"
+        },
+        {
+          "datum": "6/2027",
+          "nazov": "Polročné vyhodnotenie",
+          "text": "Návrat na výbor",
+          "stav": "plan"
+        }
+      ],
+      "poznamky": "Sme v kroku 2 – dnešné schválenie."
+    },
+    {
+      "typ": "body",
+      "eyebrow": "Čo potrebujeme",
+      "nadpis": "Tri veci, bez ktorých to nepôjde",
+      "body": [
+        {
+          "nazov": "Mandát na cenotvorbu",
+          "text": "Právo upravovať marže SME v pásme ±25 bps bez ďalšieho schvaľovania."
+        },
+        {
+          "nazov": "Kapacita underwritingu",
+          "text": "**+2 FTE** pre Mid-corp od marca 2027."
+        },
+        {
+          "nazov": "Dáta mesačne",
+          "text": "NPL report pre SME na mesačnej báze namiesto štvrťročnej."
+        }
+      ],
+      "poznamky": "Každý bod je predpoklad pre jedno z rozhodnutí."
+    },
+    {
+      "typ": "rozhodnutia",
+      "eyebrow": "Rozhodnutia",
+      "nadpis": "Na schválenie dnes",
+      "polozky": [
+        {
+          "nazov": "Cenová politika SME na Q1 2027",
+          "popis": "Udržať maržu SME na min. 2,60 % (dnes 2,65 %).",
+          "kto": "Produkt",
+          "kedy": "31. 1. 2027"
+        },
+        {
+          "nazov": "Vyšší apetít v Mid-corp",
+          "popis": "Navýšiť plán objemu o 5 % (≈ 57 mil. EUR).",
+          "kto": "Produkt + Risk",
+          "kedy": "31. 1. 2027"
+        },
+        {
+          "nazov": "Mesačný monitoring NPL v SME",
+          "popis": "SME má najvyššie NPL (2,9 %), sledovať trend mesačne.",
+          "kto": "Risk",
+          "kedy": "od 1/2027"
+        }
+      ],
+      "poznamky": "Schvaľuj priamo na slajde."
+    }
+  ]
+}
