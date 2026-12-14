@@ -11,6 +11,8 @@ Jeden súbor, bez inštalácie, funguje offline.
 - Stránka má nastavené bezpečnostné pravidlo prehliadača (Content-Security-Policy `connect-src 'none'`). Prehliadač jej zakáže akékoľvek sieťové spojenie, takže dáta nemôžu odísť, ani keby to niekto skúsil.
 - Hotová prezentácia (**Ctrl+S**) sa uloží ako nový súbor **na tvoj disk**. Do tohto repozitára nikdy nenahrávaj skutočné prezentácie ani osnovy – repozitár je verejný.
 
+**▶ Sprievodca nastavením Copilot agenta (všetko na kopírovanie):** https://pbilcik-lgtm.github.io/deck-builder/agent.html
+
 ## Ako na to
 1. V Copilote si vytvor agenta **Deck builder**:
    - Instructions: obsah súboru [`copilot/Copilot instrukcie.txt`](copilot/Copilot%20instrukcie.txt)
